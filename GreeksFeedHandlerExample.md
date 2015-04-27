@@ -1,4 +1,4 @@
-Below is an example of a Greeks feed handler that processes the following message types: LiveSurfaceAtm, OptionImpliedQuote, OptionCloseMark, OptionCloseQuote, OptionSettlementMark, OptionOpenMark by subscribing to the create and update events.  Create events will only fire once for each key and the update events will fire on every change.  The args argument in the update event handlers has a *Current* and *Previous* properties that have the respective states of the object.  The *Previous* property is null for the initial instance of the object.
+Below is an example of a Greeks feed handler that processes the following message types: _LiveSurfaceAtm_, _OptionImpliedQuote_, _OptionCloseMark_, _OptionCloseQuote_, _OptionSettlementMark_, _OptionOpenMark_ by subscribing to the create and update events.  Create events will only fire once for each key and the update events will fire on every change.  The args argument in the update event handlers has a _Current_ and _Previous_ properties that have the respective states of the object.  The _Previous_ property is null for the initial instance of the object.
 
 
 ```csharp
