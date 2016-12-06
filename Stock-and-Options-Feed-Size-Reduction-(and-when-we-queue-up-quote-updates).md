@@ -1,12 +1,12 @@
 SpiderRock mitigates the bandwidth and processing load required of the raw consolidated stock and options feeds published by the OPRA, CTA, and UTP SIPs (Security Industry Processors).  This is accomplished by a reduction in the size and number of messages delivered over our normalized feed as follows:
 
 
-I. Levels of quotes
+1) Levels of quotes
 
 Only the NBBO and 2nd level quotes are published.
 
 
-II. Quote Message Filtering/Queuing
+2) Quote Message Filtering/Queuing
 
 For Options Quote messages, for each specific security:
 
@@ -21,7 +21,7 @@ For Stock Quote changes, for each specific security:
 -if any size or exchange changes, we queue the changes (up to 10 milliseconds max) before sending out a new quote message with the current state of the security.
 
 
-3. Size Aggregation
+3) Size Aggregation
 
 If multiple exchanges have NBBO, we aggregate the size and send a bitmap of which exchanges are participating in the NBBO. Our consolidated options feed provides this cummulative size as well as the best exchange size. Our consolidated equities feed provides only the cummulative size.
 
