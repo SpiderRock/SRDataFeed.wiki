@@ -1,9 +1,9 @@
-SpiderRock mitigates the bandwidth and processing load required of the raw consolidated stock and options feeds published by the OPRA, CTA, and UTP SIPs (Security Industry Processors).  This is accomplished by a reduction in the size and number of messages delivered over our normalized feed as follows:
+SpiderRock mitigates the bandwidth and processing load required of the raw consolidated stock and options feeds published by the OPRA, CTA, and UTP SIPs (Security Industry Processors).  This is accomplished by a reduction in the size and number of messages delivered over our normalized feeds as follows:
 
 
 1) Levels of quotes
 
-Only the NBBO and 2nd level quotes are published.
+We only publish the NBBO and 2nd level quotes.
 
 
 2) Quote Message Filtering/Queuing
