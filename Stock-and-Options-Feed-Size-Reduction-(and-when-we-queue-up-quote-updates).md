@@ -10,13 +10,13 @@ We only publish the NBBO and 2nd level quotes.
 
 For Options Quote messages we receive from OPRA, for each specific security:
 
--if best bid or ask price changes, we immediately publish the quote.
+-if best bid or ask price changes, we immediately publish the quote on our feed.
 
 -if best size or best exchange changes, or if any changes occur on 2nd level, we queue the changes (up to 10 milliseconds max) before sending out a new quote message with the current state of the security.
 
 For Stock Quote messages we receive from the SIPS (CTA and UTP), for each specific security:
 
--if best bid or ask price changes, or 2nd level bid or ask price changes, we immediately publish the quote.
+-if best bid or ask price changes, or 2nd level bid or ask price changes, we immediately publish the quote on our feed.
 
 -if any size or exchange changes, we queue the changes (up to 10 milliseconds max) before sending out a new quote message with the current state of the security.
 
