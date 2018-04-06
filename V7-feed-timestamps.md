@@ -10,21 +10,21 @@ In the V7 feed messages, we have altered the timestamps used.  Here is the SIP S
 Here's what the different V7 timestamps represent now in our messages:
  
 StockBookQuote-
-                srcTimestamp is the value from the CTA/UTP feed and are in nano-seconds since epoch (Jan 1, 1970).
-                netTimestamp is the packet PTP timestamp and represents the time the packet was received by the card/switch depending on the hardware setup and is in nano-seconds since epoch.  This timestamp is not correct in some environments.
+* srcTimestamp is the value from the CTA/UTP feed and are in nano-seconds since epoch (Jan 1, 1970).
+* netTimestamp is the packet PTP timestamp and represents the time the packet was received by the card/switch depending on the hardware setup and is in nano-seconds since epoch.  This timestamp is not correct in some environments.
  
 StockPrint-
-                prtTimestamp is the value from the CTA/UTP feed and are in nano-seconds since epoch (Jan 1, 1970).
-                netTimestamp is the packet PTP timestamp and represents the time the packet was received by the card/switch depending on the hardware setup and is in nano-seconds since epoch.  This timestamp is not correct in some environments.
-                timestamp is the local date/time that we processed the print message in our feed publishing server.
+* prtTimestamp is the value from the CTA/UTP feed and are in nano-seconds since epoch (Jan 1, 1970).
+* netTimestamp is the packet PTP timestamp and represents the time the packet was received by the card/switch depending on the hardware setup and is in nano-seconds since epoch.  This timestamp is not correct in some environments.
+* timestamp is the local date/time that we processed the print message in our feed publishing server.
  
 OptionNbboQuote-
-                srcTimestamp is the value from the OPRA feed and are in nano-seconds since epoch (Jan 1, 1970).
-                netTimestamp is the packet PTP timestamp and represents the time the packet was received by the card/switch depending on the hardware setup and is in nano-seconds since epoch.  This timestamp is not correct in some environments.
-                bidTime/askTime is the time of the last bid/ask price change, calculated from the srcTimestamp and represented as milliseconds since midnight
+* srcTimestamp is the value from the OPRA feed and are in nano-seconds since epoch (Jan 1, 1970).
+* netTimestamp is the packet PTP timestamp and represents the time the packet was received by the card/switch depending on the hardware setup and is in nano-seconds since epoch.  This timestamp is not correct in some environments.
+* bidTime/askTime is the time of the last bid/ask price change, calculated from the srcTimestamp and represented as milliseconds since midnight
  
 OptionPrint-
-                prtTimestamp is the value from the OPRA feed and are in nano-seconds since epoch (Jan 1, 1970).
-                netTimestamp is the packet PTP timestamp and represents the time the packet was received by the card/switch depending on the hardware setup and is in nano-seconds since epoch.  This timestamp is not correct in some environments.
-                timestamp is the local date/time that we processed the print message in our feed publishing server.
+* prtTimestamp is the value from the OPRA feed and are in nano-seconds since epoch (Jan 1, 1970).
+* netTimestamp is the packet PTP timestamp and represents the time the packet was received by the card/switch depending on the hardware setup and is in nano-seconds since epoch.  This timestamp is not correct in some environments.
+* timestamp is the local date/time that we processed the print message in our feed publishing server.
 
