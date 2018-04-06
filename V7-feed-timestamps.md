@@ -28,3 +28,5 @@ OptionPrint-
 * netTimestamp is the packet PTP timestamp and represents the time the packet was received by the card/switch depending on the hardware setup and is in nano-seconds since epoch.  This timestamp is not correct in some environments.
 * timestamp is the local date/time that we processed the print message in our feed publishing server.
 
+NOTE: netTimestamp is a work in progress currently in V7.  Until it is fixed across the board, we recommend using the other timestamps available.
+
