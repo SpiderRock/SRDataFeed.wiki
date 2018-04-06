@@ -2,4 +2,4 @@ The "netTimestamp" field in our normalized feed messages is a hardware timestamp
 
 During certain scenarios when we purposely queue up stock and options quotes to reduce the number of quote updates we publish, "netTimestamp" will be set to ZERO.  For these specific scenarios, see Section 2 of [this page](https://github.com/SpiderRock/SRDataFeed/wiki/Stock-and-Options-Feed-Size-Reduction-(and-when-we-queue-up-quotes))
 
-NOTE: netTimestamp is reliable in V6, but is a work in progress in V7.   See the V7 Timestamps page for more information.
+NOTE: netTimestamp is reliable in V6, but is a work in progress in V7.   See the [V7 Timestamp info page](https://github.com/SpiderRock/SRDataFeed/wiki/V7-feed-timestamps) for more information.
