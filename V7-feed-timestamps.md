@@ -1,6 +1,6 @@
 In the V7 feed messages, we have altered the timestamps used.  Here is the SIP Source background:
 
-- The CTA timestamps are per block (you can have multiple messages per block) and are the time that the SIP processed/broadcast the block.  They are in full nanoseconds, but appear to only be broadcast on the microsecond boundaries (we’re following up on this with CTA).
+- The CTA timestamps are per block (you can have multiple messages per block) and are the time that the SIP processed/broadcast the block.  The field is nanosecond precision, but CTA is currently only broadcasting on the microsecond boundaries (they plan to upgrade to nanosecond precision later in 2018).
 
 - The UTP timestamps are per message and are the time that the SIP broadcast the message.  They are in full nanoseconds.
 
