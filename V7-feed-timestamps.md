@@ -2,9 +2,9 @@ In the V7 feed messages, we have altered the timestamps used.  Here is the SIP S
 
 - The CTA (NYSE/AMEX listed securities) SIP timestamp is per block (you can have multiple messages per block) and is the time that the SIP processed/broadcast the block.  The field is nanosecond precision, but CTA is currently only broadcasting on the microsecond boundaries (they plan to upgrade to nanosecond precision later in 2018).
 
-- The UTP timestamps are per message and are the time that the SIP broadcast the message.  They are in full nanoseconds.
+- The UTP (NASDAQ listed securities) timestamp is per message and is the time that the SIP broadcast the message.  They are in full nanoseconds.
 
-- The OPRA timestamps are per block and are the time that OPRA broadcast the block.  They are in full nanoseconds.
+- The OPRA timestamps is per block and is the time that OPRA broadcast the block.  They are in full nanoseconds.
 
 
 Here's what the different V7 timestamps represent now in our messages:
