@@ -1,4 +1,4 @@
-Tech Notes on Options Feed Bandwidth Reduction Algorithm
+### Tech Notes on Options Feed Bandwidth Reduction Algorithm
 
 November 2019
 
