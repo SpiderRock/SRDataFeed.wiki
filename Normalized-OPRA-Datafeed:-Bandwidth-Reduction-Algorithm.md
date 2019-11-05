@@ -4,9 +4,9 @@ November 2019
 
 The OPRA direct high bandwidth datafeed bursts greater than 10 Gbps on a typical trading day.  This makes the networking and host processing resource requirements a challenge.  Most of the data published on the OPRA feed are exchange quote updates that do not affect the NBBO, or size changes that have minimal impact on trading decisions.
 
-SpiderRock has created a normalized options feed, with a reduced bandwidth profile that is more manageable for firms utilizing options data.  Our feed is typically 1/10 the size of the OPRA feed.  We accomplish this normalization in two manners:
+The SpiderRock normalized options feed was designed with a reduced bandwidth profile that is more manageable for firms utilizing options data.  Our feed is typically 1/10 the size of the OPRA feed.  We accomplish this normalization in two manners:
 
-1.  We reduce the feed from a 16 exchange + NBBO quote messaging format, into a flat market wide NBBO feed with extra details.  As such, our number of quote messages are reduced to NBBO quote messages containing a consolidated view of the market as follows:
+### 1.  We reduce the feed from a 16 exchange + NBBO quote messaging format, into a flat market wide NBBO feed with extra details.  As such, our number of quote messages are reduced to NBBO quote messages containing a consolidated view of the market as follows:
 
 •	NBBO bid/ask price/size/largest exchange
 
