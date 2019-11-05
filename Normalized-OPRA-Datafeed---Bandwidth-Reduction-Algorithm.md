@@ -1,5 +1,7 @@
 SpiderRock Normalized OPRA Feed
+
 Tech Notes on Feed Bandwidth Reduction Algorithm
+
 November 2019
 
 The OPRA direct high bandwidth datafeed bursts greater than 10 Gbps on a typical trading day.  This makes the networking and host processing resource requirements a challenge.  Most of the data published on the OPRA feed are exchange quote updates that do not affect the NBBO, or size changes that have minimal impact on trading decisions.
