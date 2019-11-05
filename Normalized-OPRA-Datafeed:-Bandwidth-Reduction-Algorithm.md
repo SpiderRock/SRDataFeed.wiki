@@ -1,4 +1,3 @@
-SpiderRock Normalized OPRA Feed
 
 Tech Notes on Feed Bandwidth Reduction Algorithm
 
