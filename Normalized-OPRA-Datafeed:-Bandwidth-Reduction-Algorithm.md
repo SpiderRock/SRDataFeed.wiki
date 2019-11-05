@@ -17,7 +17,7 @@ The SpiderRock normalized options feed was designed with a reduced bandwidth pro
 •	2nd level best bid/ask price, along with 2nd level cumulative bid/ask size.
 
 
-2.  We shape the traffic we publish as follows:
+**2.  We shape the traffic we publish as follows:**
 
 •	We immediately publish prints and NBBO price level changes with very little processing time (min: 4us, avg: 100us, max: 50ms).  Note that max delays are rare (1 or 2 per minute) and almost all (99.9%) packets are handled between 50us and 500us.
 
@@ -28,4 +28,4 @@ The SpiderRock normalized options feed was designed with a reduced bandwidth pro
 •	Our OptionNBBOQuote message has an updateType field, which will be either [PrcChange or SizeOnly] to indicate the type of message being published.
 
 
-Please see our multicast datafeed specs for full details on the fields within our published messages.
+**Please see our multicast datafeed specs for full details on the fields within our published messages.**
