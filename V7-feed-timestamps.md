@@ -15,7 +15,7 @@ StockBookQuote-
  
 StockPrint-
 * prtTimestamp is the value from the CTA/UTP feed and are in nano-seconds since epoch (Jan 1, 1970).
-* timestamp is the local date/time that we processed the print message in our feed publishing server.
+* timestamp is the date/time that we processed the print message in our feed publishing server.  This is in Microsoft DateTime format.  See: https://docs.microsoft.com/en-us/dotnet/api/system.datetime.ticks?redirectedfrom=MSDN&view=netframework-4.8#System_DateTime_Ticks
 * netTimestamp is the packet PTP timestamp and represents the time the packet was received by the card/switch depending on the hardware setup and is in nano-seconds since epoch.  This timestamp is currently not correct in V7.  Please ignore until corrected.
 
 OptionNbboQuote-
