@@ -1,0 +1,1 @@
+Print side we generate ourselves by comparing the print price to the Nbbo quote at the time we receive the print. If the print price = ask, then we say it's an ask print. Vice versa for bid. And in between is mid.
