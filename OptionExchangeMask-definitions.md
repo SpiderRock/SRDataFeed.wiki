@@ -1,0 +1,33 @@
+Our options exchange bit mask currently is as follows:
+
+Bit Mask:
+
+AMEX =1
+BOX =2
+CBOE =4
+ISE =8
+NYSE =16
+PHLX =32
+NSDQ =64
+BATS = 128
+C2 = 256
+NQBX = 512
+MIAX = 1024
+GMNI = 2048
+CME = 4096
+CBOT = 8192
+NYMEX = 16384
+COMEX = 32768
+ICE = 65536
+EDGO = 131072
+MCRY = 262144
+MPRL = 524288
+SDRK = 1048576
+DQTE = 2097152
+
+MEMLD = 4194304
+
+CFE = 8388608
+
+
+
