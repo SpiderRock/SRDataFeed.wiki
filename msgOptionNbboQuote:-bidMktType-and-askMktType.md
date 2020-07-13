@@ -1,0 +1,1 @@
+ OPRA publishes quotes as BBO-Eligible or BBO-Ineligible.  The SpiderRock feed handler processes and determines the eligibility of the OPRA quote before publishing onto our own normalized channels.  Therefore, the client may ignore the bidMktType and askMktType fields.
