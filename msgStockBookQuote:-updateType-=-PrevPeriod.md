@@ -1,0 +1,1 @@
+On daily start-up, client may see some quotes with updateType = PrevPeriod.  These should be ignored.
