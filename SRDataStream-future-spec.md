@@ -1,1 +1,1 @@
-[here are the definitions with comments](/cpp/include/SpiderRock/DataFeed/CoreMessages.h)
+[here are the definitions with comments](/SpiderRock/SRDataFeed/cpp/include/SpiderRock/DataFeed/CoreMessages.h)
