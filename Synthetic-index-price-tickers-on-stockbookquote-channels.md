@@ -1,4 +1,4 @@
-We publish some synthetic symbols as follows:
+We publish some synthetic index symbols via msgStockBookQuote (message type = 430) on our equities multicast channels, as follows:
 
 * NDX!QQQ is the NDX index implied from QQQ etf.
 
