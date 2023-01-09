@@ -5,3 +5,7 @@ The Security Industry Processors (SIPs) for equities, have various print conditi
 Also, the SIPs do at times publish ‘Volume Only’ change messages.  You’ll see us publish a prtType of 3=VolumeOnly message every once in a while.  We don’t pass along these Volume Only messages all the time, since we may conflate them into new prints that come in right on the heels of a Volume Only message.
 
 All that to say, it’s definitely an algo that we use to keep our published prtVolume calculation as accurate as possible.  As a consumer of our feeds, you don’t need to do anything on your side.
+
+Note:  For Odd Lot traders, we do include them in our volume calculation.  They come through with a StkPrintType of 5 (for OddLots), or 6 (for OddLotExtendedHours).
+
+Reference:  We increment the daily volume for every print on the day that is flagged ‘Update Volume’ according to the UTP Sale Condition Matrix [UTP Data Feed Services Specification (utpplan.com)](https://urldefense.com/v3/__https://utpplan.com/DOC/UtpBinaryOutputSpec.pdf__;!!EU-H5SNF_94Cnw!GOImfOX7jt35gqTcoGwzsQaOvdRKI92BTVoH1_sK8k3TiyIR9XLMeMToShChBKYin9Rf5zyCMtxlOhc_2lAYSnT2ryw$) page 43-44.
