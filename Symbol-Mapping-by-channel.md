@@ -1,40 +1,40 @@
 V7 Stock and Options channels:
 
-Channel 1 = A-GOOGK
+* Channel 1 = A-GOOGK
 
-Channel 2 = GOOGL - NVD
+* Channel 2 = GOOGL - NVD
 
-Channel 3 = NVDA - SPXZZ
+* Channel 3 = NVDA - SPXZZ
 
-Channel 4 = SPY - ZZZZZ
+* Channel 4 = SPY - ZZZZZ
 
 
 V8 Options channels:
 
-A = "A" through < “COIN"
+* A = "A" through < “COIN"
 
-B = “COIN" through < “GOOGL"
+* B = “COIN" through < “GOOGL"
 
-C = ”GOOGL" through < “LRCX"
+* C = ”GOOGL" through < “LRCX"
 
-D = “LRCX" through < “NFLX"
+* D = “LRCX" through < “NFLX"
 
-E = “NFLX" through <  "NVDAA"
+* E = “NFLX" through <  "NVDAA"
 
-F = “NVDAA" through < “QQQA"
+* F = “NVDAA" through < “QQQA"
 
-G = “QQQA" though < "SPYA"
+* G = “QQQA" though < "SPYA"
 
-H= “SPYA" through “ZZZZZZ"
+* H= “SPYA" through “ZZZZZZ"
 
 
 V8 Stock channels:
 
-AB = "A" through < “GOOGL"
+* AB = "A" through < “GOOGL"
 
-CD = ”GOOGL" through < “NFLX"
+* CD = ”GOOGL" through < “NFLX"
 
-EF = “NFLX" through <  “QQQA"
+* EF = “NFLX" through <  “QQQA"
 
-GH = “QQQA" though “ZZZZZZ"
+* GH = “QQQA" though “ZZZZZZ"
 
